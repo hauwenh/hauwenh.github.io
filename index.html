@@ -198,6 +198,12 @@
       font-weight: 600;
       font-size: 0.92rem;
     }
+    .cv-list a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .cv-list a:hover { text-decoration: underline; }
 
     .interest-list {
       padding-left: 1.2rem;
@@ -279,6 +285,7 @@
         <a href="#cv"><span class="en">CV</span><span class="zh">學經歷</span></a>
         <a href="#publications"><span class="en">Publications</span><span class="zh">期刊論文</span></a>
         <a href="#grants"><span class="en">Grants</span><span class="zh">研究計畫</span></a>
+        <a href="#teaching"><span class="en">Teaching</span><span class="zh">教學講義</span></a>
       </div>
       <button class="lang-btn" onclick="toggleLang()" id="langToggleBtn">中文</button>
     </div>
@@ -337,8 +344,8 @@
         <div class="metric-label">Google Scholar</div>
         <div class="metric-value">384</div>
         <div class="metric-sub">
-          <span class="en">Citations (221 since 2021) · h-index: 9</span>
-          <span class="zh">引用次數（2021 起 221）· h-index: 9</span>
+          <span class="en">Citations (221 since 2021) · h-index: 11</span>
+          <span class="zh">引用次數（2021 起 221）· h-index: 11</span>
         </div>
       </div>
 
@@ -489,7 +496,7 @@
       </ul>
     </section>
 
-        <!-- Publications -->
+    <!-- Publications -->
     <section id="publications">
       <h2>
         <span class="en">Publications</span>
@@ -639,8 +646,6 @@
       </ul>
     </section>
 
-
-
     <!-- Research Grants -->
     <section id="grants">
       <h2>
@@ -679,6 +684,32 @@
       </ul>
     </section>
 
+    <!-- Teaching -->
+    <section id="teaching">
+      <h2>
+        <span class="en">Teaching &amp; Lecture Notes</span>
+        <span class="zh">教學課程與講義</span>
+      </h2>
+      <h3>
+        <span class="en">Graph Theory (Selected Slides)</span>
+        <span class="zh">圖論（精選投影片）</span>
+      </h3>
+      <ul class="cv-list">
+        <li>
+          <span class="cv-date">Section 14.2</span>
+          <span>
+            <a href="slides/14-2-burnside.pdf" target="_blank">Burnside's Theorem and Dihedral Groups (PDF)</a>
+          </span>
+        </li>
+        <li>
+          <span class="cv-date">Section 14.3</span>
+          <span>
+            <a href="slides/14-3-polya.pdf" target="_blank">Pólya's Enumeration Theorem (PDF)</a>
+          </span>
+        </li>
+      </ul>
+    </section>
+
     <footer>
       <span class="en">© 2026 Hau-Wen Huang. Hosted on GitHub Pages. Data updated Dec 2026.</span>
       <span class="zh">© 2026 黃皜文（Hau-Wen Huang）. 託管於 GitHub Pages，數據更新至 2026 年 12 月。</span>
@@ -691,7 +722,6 @@
       </div>
     </footer>
     <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-
 
   </div>
 
